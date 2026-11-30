@@ -15,7 +15,7 @@ education:
     year: 2021 - 2026
 
 email: "mwong053@e.ntu.edu.sg"
-# interests:
+interests:
 - Individual Differences in Learning
 
 organizations:
